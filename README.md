@@ -1,1 +1,1 @@
-Testing README
+Double click on index.html on open it in a browser or right-click and choose "open with" and then choose chrome.
